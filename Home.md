@@ -1,7 +1,8 @@
 # Immaculate SMP
 
-**Version:** 0.9.0 BETA  
-**Release Date:** December 12, 2025  
+**Version:** 0.9.5  
+**Release Date:** December 21, 2025  
+**Previous Version:** 0.9.0 BETA (December 12, 2025)  
 **Minecraft Version:** 1.21.x  
 **Author:** KenjiStudios (Jinpo)
 
@@ -73,6 +74,7 @@ Immaculate SMP is a comprehensive, feature-rich survival multiplayer plugin desi
 2. [Configuration](Configuration.md)
 3. [Commands Reference](Commands.md)
 4. [Permissions Setup](Permissions.md)
+5. **[CHANGELOG](CHANGELOG.md)** - Latest updates (v0.9.5)
 
 ---
 
@@ -120,13 +122,25 @@ Immaculate SMP is a comprehensive, feature-rich survival multiplayer plugin desi
 
 ## Version History
 
+### 0.9.5 (December 21, 2025)
+**Major Update - Event System Overhaul & Disguise Feature**
+- ✨ Complete event system redesign with 6 fully functional events
+- 🥸 New disguise system with Mojang API skin integration
+- 🎮 Configurable event worlds, locations, countdowns, and durations
+- 📍 Player teleportation with location saving & inventory management
+- ⚙️ Enhanced configuration system with bullet-proof error handling
+- 📊 Full event reward system (money + shards)
+- 🔧 Comprehensive event templates with customization
+- 📝 Complete documentation for all new features
+- **See [CHANGELOG.md](CHANGELOG.md) for full details**
+
 ### 0.9.0 BETA (December 12, 2025)
 - Initial beta release
 - Complete economy system
 - Faction system implementation
 - Full teleportation suite
 - PvP and duel mechanics
-- Event system with 6 event types
+- Event system foundation (updated in 0.9.5)
 - Crate system with GUI editor
 - Kit system with customization
 - Utility commands and settings
